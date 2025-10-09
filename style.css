@@ -22,12 +22,16 @@ body {
     opacity: 0;
     padding: 15px 20px;
     border-radius: 35px;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
 }
 .container:hover .btnsave {
     opacity: 1;
+    transform: translateY(0);
 }
 .container:hover .down_bar {
     opacity: 1;
+    transform: translateY(0);
 }
 .down_bar {
     width: 100%;
@@ -36,6 +40,8 @@ body {
     position: absolute;
     bottom: 20px;
     opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
 }
 .down_bar div {
     background-color: white;
